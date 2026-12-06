@@ -1,5 +1,5 @@
 {
-  "web_enabled": false,
+  "web_enabled": true,
   "web_url": "https://google.com",
   "web_title": "Ahtisham Developer",
   "web_delay_seconds": 10
